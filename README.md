@@ -102,6 +102,11 @@ O projeto inclui testes unitários abrangentes:
 * **Swagger**: http://localhost:8080/swagger-ui.html
 * **H2 Console**: http://localhost:8080/h2-console
 
+## Acesso Segurança - Autenticacao e Controle de Acesso
+
+Em um cenario real, implementaria autenticacao JWT com Spring Security, criando endpoints dedicados para login (/api/auth/login) e protegendo as rotas com autorizacao baseada em roles (PROFESSOR, COORDENADOR, ALUNO). O controle de acesso validaria se o usuario possui permissao para a turma/disciplina antes de permitir operacoes, garantindo que professores so acessem suas turmas e coordenadores tenham visao completa do sistema.
+
+
 ## Endpoints
 
 * **GET /api/boletim/turmas** - Lista turmas
@@ -126,3 +131,4 @@ O sistema inclui dados pré-carregados:
 ## Desenvolvido por
 
 Rodrigo Bampi - https://github.com/rodrigobampi
+
